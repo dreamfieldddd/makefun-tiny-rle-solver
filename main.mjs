@@ -1,0 +1,1 @@
+import{readdirSync as r,readFileSync as d,writeFileSync as w,mkdirSync as m}from'fs';let f=r('/input')[0];m('/output',{recursive:true});w('/output/'+f.slice(0,-2)+'out',d('/input/'+f,'utf8').trim().split(/\s+/).slice(1).map(s=>s.replace(/(.)\1*/g,(a,c)=>a.length+c)).join('\n'))
